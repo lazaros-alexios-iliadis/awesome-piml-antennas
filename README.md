@@ -227,7 +227,7 @@ Spectral bias, conservation laws and structure-preserving networks.
 
 ## Contributing
 
-Missing a paper or a code link? See [CONTRIBUTING.md](CONTRIBUTING.md). The list is generated from ['data/papers.csv'](data/papers.csv).
+Missing a paper or a code link? See [CONTRIBUTING.md](CONTRIBUTING.md). The list is generated from ['papers.csv'](papers.csv).
 
 ## Citation
 
